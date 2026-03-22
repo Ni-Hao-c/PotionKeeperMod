@@ -1,0 +1,11 @@
+{
+  "id": "Potion_Keeper",
+  "name": "Potion_Keeper",
+  "author": "飞鸟、ai",
+  "description": "Modding Potion_Keeper for Slay the Spire 2",
+  "version": "v0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
